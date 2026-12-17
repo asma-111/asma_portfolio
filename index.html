@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio d'Asma Badreddine, développeuse web diplômée en génie logiciel.">
+  <title>Asma Badreddine | Développeuse Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <a href="#apropos" class="brand" aria-label="Accueil">
+      <svg class="brand-icon" viewBox="0 0 64 48" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="9" y="4" width="46" height="30" rx="3"/>
+        <path d="M3 41h58l-4 3H7z"/>
+        <path d="M27 14l-6 6 6 6M37 14l6 6-6 6" stroke="#e11d48"/>
+        <path d="M34 12l-4 16" stroke="#e11d48"/>
+      </svg>
+      <span class="brand-text">
+        <strong>Asma</strong>
+        <small>Développeuse Web</small>
+      </span>
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#apropos" class="nav-link active" data-section="apropos">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l9 8h-2.5v9h-5v-6h-3v6h-5v-9H3z"/></svg>
+        <span>À propos</span>
+      </a>
+      <a href="#competences" class="nav-link" data-section="competences">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+        <span>Compétences</span>
+      </a>
+      <a href="#formation" class="nav-link" data-section="formation">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg>
+        <span>Formation</span>
+      </a>
+      <a href="#projets" class="nav-link" data-section="projets">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 014.5 5H9l2 2.5h8.5A1.5 1.5 0 0121 9v9.5a1.5 1.5 0 01-1.5 1.5h-15A1.5 1.5 0 013 18.5z"/></svg>
+        <span>Projets</span>
+      </a>
+      <a href="#contact" class="nav-link" data-section="contact">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Contact</span>
+      </a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Tiroir de navigation (mobile / tablette) -->
+  <div class="drawer-overlay" id="overlay"></div>
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu">&times;</button>
+    <a href="#apropos">À propos</a>
+    <a href="#competences">Compétences</a>
+    <a href="#formation">Formation</a>
+    <a href="#projets">Projets</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
+  <main>
+    <!-- ============ HÉRO / À PROPOS ============ -->
+    <section class="hero" id="apropos">
+      <div class="wave wave-hero-top" aria-hidden="true"></div>
+      <div class="wave wave-hero-bottom" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <div class="hero-text">
+          <span class="red-bar"></span>
+          <h1>À propos <span class="red">de moi.</span></h1>
+          <p>
+            Je suis Asma Badreddine, diplômée en <strong class="hl">génie logiciel</strong>
+            (FST Errachidia, Université Moulay Ismail, 2026). J'aime concevoir des applications et
+            des sites web, de l'interface (HTML, CSS, JavaScript) jusqu'à la base de données
+            (SQL, MySQL). Pour mon projet de fin d'études, j'ai développé un système de détection
+            de <strong class="hl">fake news</strong> basé sur le traitement du langage naturel (NLP)
+            et <strong class="hl">l'intelligence artificielle</strong>, ce qui m'a donné le goût de
+            la recherche et de la résolution de problèmes concrets. Curieuse et motivée.
+          </p>
+          <a href="#competences" class="btn-pill">
+            Découvrir plus
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v16M5 13l7 7 7-7"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-photo">
+          <div class="photo-ring">
+            <!-- Remplace images/asma.jpg par ta vraie photo -->
+            <img src="images/asma.jpg" alt="Portrait d'Asma Badreddine" width="320" height="320"
+                 onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 200 200%22%3E%3Crect width=%22200%22 height=%22200%22 fill=%22%23161616%22/%3E%3Ccircle cx=%22100%22 cy=%2282%22 r=%2236%22 fill=%22%23333%22/%3E%3Cpath d=%22M30 200c0-44 31-70 70-70s70 26 70 70z%22 fill=%22%23333%22/%3E%3C/svg%3E'">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMPÉTENCES ============ -->
+    <section class="band" id="competences">
+      <div class="band-head">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
+        </div>
+        <span class="v-bar"></span>
+        <h2>Compétences</h2>
+      </div>
+      <div class="band-body">
+        <div class="skills-grid">
+          <article class="card"><h3>Front-end</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+          <article class="card"><h3>Langages</h3><ul class="tags"><li>Python</li><li>Java</li><li>JavaScript</li></ul></article>
+          <article class="card"><h3>Bases de données</h3><ul class="tags"><li>SQL</li><li>MySQL</li></ul></article>
+          <article class="card"><h3>IA &amp; Data</h3><ul class="tags"><li>NLP</li><li>Machine Learning</li><li>Analyse de données (Python)</li></ul></article>
+          <article class="card"><h3>Outils</h3><ul class="tags"><li>Git</li><li>GitHub</li></ul></article>
+          <article class="card"><h3>Systèmes &amp; réseaux</h3><ul class="tags"><li>Linux</li><li>Réseaux</li><li>Virtualisation</li></ul></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FORMATION ============ -->
+    <section class="band" id="formation">
+      <div class="band-head">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.9V17h2V9zM5 13.2v4L12 21l7-3.8v-4L12 17z"/></svg>
+        </div>
+        <span class="v-bar"></span>
+        <h2>Formation</h2>
+      </div>
+      <div class="band-body">
+        <div class="timeline">
+          <article class="card timeline-item">
+            <span class="date">2026</span>
+            <h3>Licence en génie logiciel</h3>
+            <p class="muted">FST Errachidia, Université Moulay Ismail</p>
+            <p>Projet de fin d'études : système de détection de fake news basé sur le NLP et l'intelligence artificielle.</p>
+          </article>
+          <article class="card timeline-item">
+            <span class="date">2026</span>
+            <h3>Diplôme d’études universitaires scientifiques et techniques (DEUST) — MIP</h3>
+            <p class="muted">FST Errachidia, Université Moulay Ismaïl — Obtenu conjointement à la licence</p>
+          </article>
+          <article class="card timeline-item">
+            <span class="date">2022</span>
+            <h3>Baccalauréat sciences physiques, option français — Mention Bien</h3>
+            <p class="muted">Lycée qualifiant Almorabitin, Tinghir</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETS ============ -->
+    <section class="band" id="projets">
+      <div class="band-head">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 014.5 5H9l2 2.5h8.5A1.5 1.5 0 0121 9v9.5a1.5 1.5 0 01-1.5 1.5h-15A1.5 1.5 0 013 18.5z"/></svg>
+        </div>
+        <span class="v-bar"></span>
+        <h2>Projets</h2>
+      </div>
+      <div class="band-body">
+        <div class="projects-grid">
+          <article class="card project">
+            <h3>Détection de fake news</h3>
+            <p>Projet de fin d'études : système de classification d'articles basé sur le traitement du langage naturel (NLP) et l'intelligence artificielle.</p>
+            <ul class="tags"><li>Python</li><li>NLP</li><li>IA</li></ul>
+            <a href="#" class="link-red">Voir le projet →</a>
+          </article>
+          <article class="card project">
+            <h3>Portfolio personnel</h3>
+            <p>Mon site web, publié avec GitHub Pages.</p>
+            <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+            <a href="https://github.com/Asma-111" class="link-red" target="_blank" rel="noopener">Voir sur GitHub →</a>
+          </article>
+          <article class="card project">
+            <h3>Prochain projet</h3>
+            <p>Description courte, bientôt disponible.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="band" id="contact">
+      <div class="band-head">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </div>
+        <span class="v-bar"></span>
+        <h2>Contact</h2>
+      </div>
+      <div class="band-body contact-body">
+        <div class="contact-info">
+          
+          <ul>
+            <li><span class="red">Email :</span> <a href="mailto:asmabadreddine19@gmail.com">asmabadreddine19@gmail.com</a></li>
+            <li><span class="red">GitHub :</span> <a href="https://github.com/Asma-111" target="_blank" rel="noopener">github.com/Asma-111</a></li>
+            <li><span class="red">Lieu :</span> Tinghir, Maroc</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wave wave-footer" aria-hidden="true"></div>
+    <p>© 2026 Asma Badreddine. Tous droits réservés.</p>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/ton-profil" target="_blank" rel="noopener" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 2H3.6A1.6 1.6 0 002 3.6v16.8A1.6 1.6 0 003.6 22h16.8a1.6 1.6 0 001.6-1.6V3.6A1.6 1.6 0 0020.4 2zM8.1 18.6H5.4V9.9h2.7zM6.7 8.7a1.6 1.6 0 110-3.1 1.6 1.6 0 010 3.1zm11.9 9.9h-2.7v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3h-2.7V9.9h2.6v1.2a2.8 2.8 0 012.5-1.4c2.7 0 3.2 1.8 3.2 4.1z"/></svg>
+      </a>
+      <a href="https://github.com/Asma-111" target="_blank" rel="noopener" aria-label="GitHub">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 00-3.6 22.4c.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.200 1.8 1.200 1 1.800 2.700 1.300 3.300 1 .1-.700.400-1.300.700-1.600-2.600-.3-5.300-1.300-5.300-5.700 0-1.300.5-2.300 1.200-3.100-.1-.3-.5-1.500.1-3.100 0 0 1-.3 3.200 1.200a11 11 0 015.800 0c2.200-1.500 3.200-1.200 3.200-1.200.6 1.600.2 2.800.1 3.100.8.800 1.200 1.800 1.200 3.100 0 4.400-2.700 5.400-5.300 5.700.4.400.8 1.100.8 2.200v3.200c0 .3.200.7.800.6A11.500 11.500 0 0012 .5z"/></svg>
+      </a>
+      <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.200a3 3 0 00-2.100-2.100C19 4.600 12 4.600 12 4.600s-7 0-8.900.5A3 3 0 001 7.200 31 31 0 00.500 12 31 31 0 001 16.800a3 3 0 002.100 2.100c1.900.5 8.900.5 8.900.5s7 0 8.900-.5a3 3 0 002.100-2.100 31 31 0 00.5-4.800 31 31 0 00-.5-4.800zM9.800 15V9l5.800 3z"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
