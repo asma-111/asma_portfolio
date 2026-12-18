@@ -394,3 +394,9 @@ ul { list-style: none; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 12px;
+}
